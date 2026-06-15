@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="hu">
+    <head>
+        <meta charset="UTF-8" />
+        <meta
+            name="viewport"
+            content="width=device-width, initial-scale=1.0"
+        />
+        <link
+            rel="stylesheet"
+            href="./stilus.css"
+        />
+        <link
+            rel="shortcut icon"
+            href="./JavaScript-logo.png"
+            type="image/x-icon"
+        />
+        <base target="_blank" />
+        <title>JavaScript nyelvtani alapok</title>
+    </head>
+    <body>
+        <div id="tarto">
+            <h1><a href="./index.html">JavaScript nyelvtani alapok</a></h1>
+            <h2>Források:</h2>
+            <p>
+                <a
+                    href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Grammar_and_types"
+                    >MDN JavaScript Grammar and Types</a
+                >
+            </p>
+            <p>
+                <a href="https://javascript.info/structure"
+                    >JavaScript Info - Code Structure</a
+                >-től
+            </p>
+            <p>
+                <a href="https://javascript.info/types"
+                    >JavaScript Info - Data types</a
+                >-ig
+            </p>
+            <p>
+                <a href="https://javascript.info/var"
+                    >JavaScript Info - The old "var"</a
+                >
+            </p>
+            <p>
+                <a href="https://javascript.info/global-object"
+                    >JavaScript Info - Global object</a
+                >
+            </p>
+            <p>
+                <a href="https://javascript.info/primitives-methods"
+                    >JavaScript Info - Methods of primitives</a
+                >
+            </p>
+            <p>
+                <a href="https://www.javascripttutorial.net/javascript-syntax/"
+                    >JavaScript Tutorial - JavaScript Syntax</a
+                >-tól
+            </p>
+            <p>
+                <a
+                    href="https://www.javascripttutorial.net/javascript-data-types/"
+                    >JavaScript Tutorial - Data Types</a
+                >-ig
+            </p>
+            <p>
+                <a href="https://www.javascripttutorial.net/javascript-let/"
+                    >JavaScript Tutorial - JavaScript let: Declaring
+                    Block-Scoped Variables</a
+                >
+            </p>
+            <p>
+                <a href="https://www.javascripttutorial.net/javascript-const/"
+                    >JavaScript Tutorial - JavaScript const: Declaring Constants
+                    in ES6</a
+                >
+            </p>
+            <p>
+                <a
+                    href="https://www.javascripttutorial.net/difference-between-var-and-let/"
+                    >JavaScript Tutorial - Differences Between var and let</a
+                >
+            </p>
+            <h2>Javascript nyelvtani szabályok</h2>
+            <div class="szoveg-tarto">
+                <h4>Kérdések:</h4>
+                <ol>
+                    <li>
+                        Mit jelent, hogy egy programozási nyelv kis-, és
+                        nagybetűérzékeny (case-sensitive)?
+                    </li>
+                    <li>Melyik karakterkészletet használja a JavaScript?</li>
+                    <li>
+                        Mik az utasítások (statement), és a programblokkok a
+                        JavaScript-ben?
+                    </li>
+                    <li>Mi az az Automatic Insertion of Semicolons (ASI)?</li>
+                    <li>
+                        Mik azok a token-ek, vezérlőkarakterek (control
+                        character), sorzárok (line terminator), kommentek
+                        (comment) és szóköz karakterek (whitespace), amelyeket a
+                        script fordítása után kapunk?
+                    </li>
+                    <li>Mi az a "use strict"; és mire használható?</li>
+                    <li>Milyen kommenttípusok léteznek a JavaScript-ben?</li>
+                    <li>
+                        Hányféleképpen tudunk változókat deklarálni
+                        (declaration) a JavaScript-ben?
+                    </li>
+                    <li>
+                        Milyen szabályokat kell követni a változók nevének, az
+                        úgynevezett azonósítóknak (identifer) a létrehozásakor?
+                    </li>
+                    <li>
+                        Mi a különbség a snake_case, a kebab-case, a PascalCase
+                        és a camelCase elnevezési konvekciók között?
+                    </li>
+                    <li>Mik azok a foglalt szavak (reserved words)?</li>
+                    <li>
+                        Mi a különbség a deklaráció és a definíció
+                        (inicializáció, értékadás) között?
+                    </li>
+                    <li>
+                        Mi az összefüggés az undefined érték és a ReferenceError
+                        illetve SyntaxError között értékadáskor?
+                    </li>
+                    <li>Mit jelent a "strict" mód a JavaScript esetén?</li>
+                    <li>Mit jelent a destruktuáló (destucturing) szintaxis?</li>
+                    <li>
+                        A változók milyen hatókörökhöz (scope) tartozhatnak?
+                    </li>
+                    <li>
+                        Mi a különbség a globális és a lokális változó között?
+                    </li>
+                    <li>
+                        Mi a különbség a var és a let kulcsszó használata
+                        között?
+                    </li>
+                    <li>
+                        Mit nevezünk változó felemelésnek (variable hoisting)?
+                    </li>
+                    <li>
+                        Mit nevezünk ideiglenes halálzónának (Temporal Dead Zone
+                        - TDZ)?
+                    </li>
+                    <li>
+                        Mi az az IIFE és milyen kapcsolata van a var
+                        kulcsszóval?
+                    </li>
+                    <li>Mi az a globális objektum weboldalak esetén?</li>
+                    <li>Mi az a globalThis változó?</li>
+                    <li>Milyen tulajdonságai vannak egy konstansnak?</li>
+                    <li>
+                        Mi a különbség a konstansValtozo és a KONSTANS_VALTOZO
+                        jelölés között konstansok esetén?
+                    </li>
+                    <li>
+                        Milyen adattípusok léteznek a JavaScript programozási
+                        nyelvben?
+                    </li>
+                    <li>
+                        Mik azok a csomagoló objektumok "wrapper object" a
+                        JavaScript programozási nyelvben?
+                    </li>
+                    <li>
+                        Mi az a typeof operátor és mire használható a JavaScript
+                        programozási nyelvben?
+                    </li>
+                    <li>
+                        Mire használhato az Object.is() metódus a JavaScript
+                        programozási nyelvben?
+                    </li>
+                    <li>
+                        Mik azok a literálok a JavaScript programozási nyelvben?
+                    </li>
+                    <li>Mi a szerepe a záró vesszőnek (trailing comma)?</li>
+                </ol>
+            </div>
+        </div>
+    </body>
+</html>
